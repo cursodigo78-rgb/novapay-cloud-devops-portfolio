@@ -39,6 +39,14 @@ pagamentos em EC2, o security group dele e os discos foram criados à mão no co
 ## O mapa da conta
 Mapa da conta: na stack (verde) vs criado à mão (laranja)<img width="2988" height="2160" alt="account-map" src="https://github.com/user-attachments/assets/0e119c3b-f4ef-4848-ab38-b66aef9c6bba" />
 
+## Evidências
+| O que mostra | Print |
+|---|---|
+| O plano do agente e a minha aprovação | ![plano](01-plan-and-go.png) |
+| Os agentes e o CLAUDE.md no repositório | ![agentes](02-agents-and-claude-md.png) |
+| O inventário com o custo por mês e o total | ![inventário](04-inventory-costs.png) |
+| Os riscos e a minha decisão | ![decisão](06-surprises-and-decision.png) |
+
 ## Como funciona
 1. A NovaPay roda numa conta AWS, criada por uma stack do CloudFormation, mais recursos criados à mão.
 2. O agente trabalha com uma identidade IAM própria, limitada e somente leitura.
